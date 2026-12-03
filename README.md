@@ -69,7 +69,7 @@ Try them with `src/CampusHub.Api/CampusHub.Api.http`.
 
 ## Adding a unit (student teams)
 
-Read **[docs/UNIT_GUIDE.md](docs/UNIT_GUIDE.md)**. In short: you only **add** files.
+Read **[docs/UNIT_GUIDE.md](docs/UNIT_GUIDE.md)** and **[CONTRIBUTING.md](CONTRIBUTING.md)** (branch naming and workflow). In short: you only **add** files.
 
 - Services and repositories register themselves by name (`XyzService : IXyzService`).
 - EF configurations are discovered automatically; nobody edits the `DbContext`.

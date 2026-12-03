@@ -1,0 +1,4 @@
+# Test names follow Method_Scenario_Expected, so underscores are allowed here.
+[*.cs]
+dotnet_naming_rule.types_pascal.severity = none
+dotnet_naming_rule.async_methods_end_in_async.severity = none

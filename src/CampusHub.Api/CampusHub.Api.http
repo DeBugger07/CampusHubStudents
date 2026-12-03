@@ -1,0 +1,31 @@
+# Try the API straight from Visual Studio / Rider / VS Code (REST Client).
+@baseUrl = http://localhost:5080/api
+
+### List departments
+GET {{baseUrl}}/departments
+
+### Search students (filters + paging)
+GET {{baseUrl}}/students?search=a&status=Active&page=1&pageSize=5
+
+### Dashboard
+GET {{baseUrl}}/dashboard/summary
+
+### 400 Bad Request: validation fails (empty name, bad email, bad roll number)
+POST {{baseUrl}}/students
+Content-Type: application/json
+
+{
+  "firstName": "",
+  "lastName": "Test",
+  "email": "not-an-email",
+  "rollNumber": "123",
+  "departmentId": "00000000-0000-0000-0000-000000000000",
+  "semester": 12
+}
+
+### 404 Not Found
+GET {{baseUrl}}/students/11111111-1111-1111-1111-111111111111
+
+### 409 Conflict: try deleting a department that still has students
+# Copy a department id from the first request and paste it here.
+DELETE {{baseUrl}}/departments/PASTE-DEPARTMENT-ID

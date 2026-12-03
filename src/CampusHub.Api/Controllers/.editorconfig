@@ -1,0 +1,5 @@
+# Controller actions are an exception to the "...Async" suffix rule:
+# action names become route/action names (CreatedAtAction(nameof(GetById))), and the
+# ASP.NET Core convention is to leave the suffix off.
+[*.cs]
+dotnet_naming_rule.async_methods_end_in_async.severity = none

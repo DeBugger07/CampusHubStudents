@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Application depends ONLY on Domain (plus FluentValidation). No EF Core, no ASP.NET. -->
+  <ItemGroup>
+    <ProjectReference Include="..\CampusHub.Domain\CampusHub.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="CampusHub.UnitTests" />
+    <!-- Moq creates proxies at runtime and needs to see internal types too. -->
+    <InternalsVisibleTo Include="DynamicProxyGenAssembly2" />
+  </ItemGroup>
+
+</Project>
